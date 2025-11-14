@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site de rencontre</title>
+    <link rel="stylesheet" href="part.css">
+</head>
+<body>
+    <header>
+        <h1>Bienvenue sur LoveConnect</h1>
+        <p>Trouvez votre partenaire en toute simplicité</p>
+        
+    </header>
+
+    <section class="form-section">
+        <h2>Inscrivez-vous</h2>
+        <form action="register.php" method="POST">
+            <div class="input-group">
+                <input type="text" id="nom" name="nom" required>
+                <label for="nom">Nom</label>
+            </div>
+            <div class="input-group">
+                <input type="text" id="prenom(s)" name="prenom(s)" required>
+                <label for="prenom(s)">Prenom(s)</label>
+            </div>
+            <div class="input-group">
+                <input type="email" id="email" name="email" required>
+                <label for="email">Email</label>
+            </div>
+            <div class="input-group">
+                <input type="password" id="password" name="password" required>
+                <label for="password">Mot de passe</label>
+            </div>
+            <div class="input-group">
+                <input type="password" id="confirm-password" name="confirm-password" required>
+                <label for="confirm-password">Confirmer le mot de passe</label>
+            </div>
+            <button type="submit">S'inscrire</button>
+        </form>
+    </section>
+</body>
+</html>
